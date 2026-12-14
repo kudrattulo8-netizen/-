@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аба ырайы</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🌤 Аба ырайы</h1>
+        <p>Каалаган шаардын аба ырайын билиңиз</p>
+
+        <div class="search">
+            <input type="text" id="cityInput"
+                   placeholder="Шаардын атын жазыңыз...">
+            <button id="searchBtn">Издөө</button>
+        </div>
+
+        <p id="message"></p>
+
+        <div id="weather" class="weather hidden">
+            <h2 id="cityName"></h2>
+            <div id="weatherIcon">🌤</div>
+            <h1 id="temperature">0°C</h1>
+            <p id="description"></p>
+
+            <div class="details">
+                <div>
+                    <h3>💧 Нымдуулук</h3>
+                    <p id="humidity">0%</p>
+                </div>
+
+                <div>
+                    <h3>💨 Шамал</h3>
+                    <p id="wind">0 км/саат</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="forecast"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
